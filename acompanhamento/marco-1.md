@@ -204,3 +204,10 @@ Essa estratégia sugere uma exploração da rede **por níveis**, que posteriorm
 * **TTL:** pertence à consulta/mensagem, não às arestas.
 * **Objetivo:** contar os nós que não podem ser alcançados a partir de um nó inicial dentro do limite definido pelo TTL.
 * **Hipótese de solução:** explorar os nós progressivamente por níveis até atingir o limite do TTL.
+
+
+## 6. Referências Bibliográficas
+
+1. SEDGEWICK, Robert; WAYNE, Kevin. Algorithms. Addison-wesley professional, 2014. Disponivel online: https://algs4.cs.princeton.edu/home/
+2. NICOLETTI, Maria do Carmo; HRUSCHKA JUNIOR, Estevam R. Fundamentos da teoria dos grafos para computação. 3. ed. Rio de Janeiro: LTC, 2017.
+3. Site de programação competitiva: https://onlinejudge.org/external/3/336.pdf - UVa - 336 A Node Too Far
