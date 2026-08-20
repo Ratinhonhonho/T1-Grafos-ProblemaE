@@ -8,9 +8,9 @@ Na lista de adjacência, cada vértice possui uma lista contendo os seus vértic
 
 Uma matriz de adjacência também poderia representar corretamente o grafo. Porém, considerando o limite de 30 vértices, uma matriz poderia possuir:
 
-[
+$$
 30 \times 30 = 900
-]
+$$
 
 posições, independentemente da quantidade real de conexões existentes.
 
@@ -158,9 +158,9 @@ Internamente:
 
 A ordem do grafo corresponde à quantidade de vértices.
 
-[
+$$
 |V| = 5
-]
+$$
 
 Portanto:
 
@@ -170,9 +170,9 @@ Portanto:
 
 O tamanho do grafo corresponde à quantidade de arestas.
 
-[
+$$
 |E| = 4
-]
+$$
 
 Portanto:
 
@@ -202,15 +202,15 @@ d(4) = 1
 
 A soma dos graus é:
 
-[
+$$
 1 + 3 + 2 + 1 + 1 = 8
-]
+$$
 
 Como existem quatro arestas:
 
-[
+$$
 2|E| = 2 \times 4 = 8
-]
+$$
 
 Logo, a soma dos graus é compatível com a quantidade de arestas da instância.
 
@@ -218,19 +218,23 @@ Logo, a soma dos graus é compatível com a quantidade de arestas da instância.
 
 O grau médio é calculado por:
 
-[
-\bar d = \frac{2|E|}{|V|}
-]
+$$
+\bar{d} = \frac{2|E|}{|V|}
+$$
 
 Substituindo:
 
-[
-\bar d = \frac{2 \times 4}{5}
-]
+$$
+\bar{d} = \frac{2 \times 4}{5}
+$$
 
-[
-\bar d = 1,6
-]
+$$
+\bar{d} = \frac{8}{5}
+$$
+
+$$
+\bar{d} = 1{,}6
+$$
 
 Portanto:
 
@@ -240,23 +244,39 @@ Portanto:
 
 O número máximo possível de arestas para um grafo simples não direcionado com cinco vértices é:
 
-[
+$$
+E_{max} = \frac{|V|(|V|-1)}{2}
+$$
+
+Substituindo:
+
+$$
 E_{max} = \frac{5(5-1)}{2}
-]
+$$
 
-[
+$$
+E_{max} = \frac{5 \times 4}{2}
+$$
+
+$$
 E_{max} = 10
-]
+$$
 
-Como a instância possui quatro arestas:
+Como a instância possui quatro arestas, a densidade é:
 
-[
+$$
+\rho = \frac{|E|}{E_{max}}
+$$
+
+Substituindo:
+
+$$
 \rho = \frac{4}{10}
-]
+$$
 
-[
-\rho = 0,4
-]
+$$
+\rho = 0{,}4
+$$
 
 Portanto:
 
@@ -303,7 +323,19 @@ A validação também pode ser feita pelas medidas estruturais:
 * 5 vértices na instância correspondem a 5 índices internos;
 * 4 conexões correspondem a 4 arestas;
 * os graus obtidos pela lista coincidem com a representação gráfica;
-* a soma dos graus é 8, igual a `2 × |E|`.
+* a soma dos graus é 8, igual a:
+
+$$
+2 \times |E|
+$$
+
+Como:
+
+$$
+2 \times 4 = 8
+$$
+
+a representação está consistente.
 
 Portanto, a lista de adjacência representa corretamente a instância definida no Marco 1.
 
