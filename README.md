@@ -257,19 +257,22 @@ Também foram testados separadamente:
 
 ## Evidência de Accepted
 
-A evidência deverá ser armazenada em:
+Devido à indisponibilidade do sistema de cadastro e autenticação do UVa Online Judge no período de finalização do trabalho, não foi possível realizar a submissão oficial da solução na plataforma.
 
-```text
-evidencias/accepted.png
-```
+Foram realizadas tentativas de criação e confirmação de conta, porém o e-mail de verificação necessário para acesso ao sistema não foi recebido, mesmo após verificação da caixa de entrada e spam.
 
-ou:
+Como alternativa de validação, a implementação foi testada utilizando:
 
-```text
-evidencias/accepted.pdf
-```
+- o exemplo oficial do problema UVa 336 — A Node Too Far;
+- casos com TTL igual a zero;
+- origem inexistente no grafo;
+- grafo desconectado;
+- múltiplas redes;
+- múltiplas consultas.
 
-**Status atual:** a implementação foi validada com o exemplo oficial e com casos adicionais. A evidência do `Accepted` deverá ser adicionada após a submissão ao juiz online.
+A saída obtida para o exemplo oficial coincidiu com a saída esperada do problema.
+
+Assim que a plataforma estiver acessível, a submissão oficial poderá ser realizada e a evidência de `Accepted` adicionada à pasta `evidencias/`.
 
 ## Uso de Inteligência Artificial
 
