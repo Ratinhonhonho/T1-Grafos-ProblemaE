@@ -11,8 +11,8 @@ Cada aresta representa uma conexão direta entre dois nós. Como o problema cons
 ## Integrantes
 
 - Renato Romano — 242604
-- Antônio Eduardo — matrícula a adicionar
-- Yan Felipe — matrícula a adicionar
+- Antônio Eduardo —2420517
+- Yan Felipe — 2420526
 
 ## Linguagem
 
